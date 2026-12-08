@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:procurement;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  flyway:
+    enabled: false
+
+app:
+  dev-seed:
+    enabled: true
+    password: Password#2026!
+  bootstrap:
+    admin-email: dev-admin@procurement.local
+    admin-name: System Administrator
+    admin-password: Password#2026!
